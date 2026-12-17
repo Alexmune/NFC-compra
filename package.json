@@ -1,0 +1,1 @@
+{"description":"Lista de la compra compartida, sin servicios externos","engines":{"node":">=24"},"main":"server.js","name":"nfc-compra","private":true,"scripts":{"start":"node server.js","test":"node test.js"},"version":"2.0.0"}
