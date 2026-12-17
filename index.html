@@ -4,27 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Compra</title>
-    
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./styles.css" />
-
-    <!-- Iconos para el móvil -->
     <link rel="icon" type="image/png" href="icon.png" />
     <link rel="apple-touch-icon" href="icon.png" />
-    
-    <!-- Pantalla completa en Android -->
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="theme-color" content="#d4edda" />
-
-    <!-- Pantalla completa en iPhone -->
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  </head>
   </head>
   <body>
     <main class="app-shell">
@@ -35,9 +24,7 @@
             <h1>Compra</h1>
             <p id="week-label" class="subheading" style="display: none;"></p>
           </div>
-          <button id="clear-button" class="clear-button" type="button">
-            Compra realizada
-          </button>
+          <button id="clear-button" class="clear-button" type="button">Compra realizada</button>
         </div>
 
         <section class="quick-picks">
@@ -51,24 +38,14 @@
         <form id="item-form" class="composer">
           <p class="section-label">Añadir algo más</p>
           <label class="sr-only" for="item-input">Añadir producto</label>
-          <input
-            id="item-input"
-            name="item"
-            type="text"
-            placeholder="Añadir a la lista"
-            autocomplete="off"
-            maxlength="120"
-            required
-          />
+          <input id="item-input" name="item" type="text" placeholder="Añadir a la lista" autocomplete="off" maxlength="120" required />
           <button type="submit">Añadir</button>
         </form>
 
         <p id="status" class="status" aria-live="polite"></p>
-
         <ul id="shopping-list" class="shopping-list"></ul>
       </section>
     </main>
-
-    <script type="module" src="./app.js"></script>
+    <script src="./app.js" defer></script>
   </body>
 </html>
